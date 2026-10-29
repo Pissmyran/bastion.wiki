@@ -1,6 +1,6 @@
 # bastion
 
-**Dokumentation:** [pissmyran.github.io/bastion](https://pissmyran.github.io/bastion/)
+**Documentation:** [pissmyran.github.io/bastion](https://pissmyran.github.io/bastion/)
 
 ## Ingångar
 

@@ -4,8 +4,8 @@ Tillbaka till [Home](Home).
 
 ## Canonical dokument
 
-- **[Synkformat](https://github.com/pissmyran/bastion/blob/main/docs/synkformat.md)**
-- **[Bidra](https://github.com/pissmyran/bastion/blob/main/docs/bidra.md)**
+- **[Sync format](https://github.com/pissmyran/bastion/blob/main/docs/sync-format.md)**
+- **[Contribute](https://github.com/pissmyran/bastion/blob/main/docs/contributing.md)**
 
 ## Samarbete
 
