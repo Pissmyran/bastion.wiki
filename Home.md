@@ -1,6 +1,6 @@
 # bastion
 
-**Documentation:** [myrpisset.github.io/bastion](https://myrpisset.github.io/bastion/)
+**Documentation:** [docs.denied.se/bastion](https://docs.denied.se/bastion/)
 
 ## Ingångar
 
