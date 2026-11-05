@@ -5,11 +5,11 @@
 ## Ingångar
 
 - [Dokumentation](Documentation)
-- [Repository](https://github.com/Myrpisset/bastion)
-- [README](https://github.com/Myrpisset/bastion/blob/main/README.md)
-- [Versionsstyrda docs](https://github.com/Myrpisset/bastion/tree/main/docs)
-- [Issues](https://github.com/Myrpisset/bastion/issues)
-- [Discussions](https://github.com/Myrpisset/bastion/discussions)
+- [Repository](https://github.com/Pissmyran/bastion)
+- [README](https://github.com/Pissmyran/bastion/blob/main/README.md)
+- [Versionsstyrda docs](https://github.com/Pissmyran/bastion/tree/main/docs)
+- [Issues](https://github.com/Pissmyran/bastion/issues)
+- [Discussions](https://github.com/Pissmyran/bastion/discussions)
 
 ## Ägarskap
 

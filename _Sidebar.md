@@ -5,10 +5,10 @@
 
 **Canonical**
 
-- [README](https://github.com/Myrpisset/bastion/blob/main/README.md)
-- [docs/](https://github.com/Myrpisset/bastion/tree/main/docs)
+- [README](https://github.com/Pissmyran/bastion/blob/main/README.md)
+- [docs/](https://github.com/Pissmyran/bastion/tree/main/docs)
 
 **Samarbete**
 
-- [Issues](https://github.com/Myrpisset/bastion/issues)
-- [Discussions](https://github.com/Myrpisset/bastion/discussions)
+- [Issues](https://github.com/Pissmyran/bastion/issues)
+- [Discussions](https://github.com/Pissmyran/bastion/discussions)
