@@ -1,6 +1,6 @@
 # bastion
 
-**Documentation:** [docs.denied.se/bastion](https://docs.denied.se/bastion/)
+Bastion is an SSH client for several platforms. Each platform has its own repo with its own code, versions and documentation. This repo is the hub: it gathers the links, describes what is shared and takes issues that concern every platform.
 
 ## Ingångar
 
